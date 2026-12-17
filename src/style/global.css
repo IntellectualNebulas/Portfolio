@@ -97,7 +97,12 @@ input:hover {
     height: auto;
     opacity: 0.6;
 
-    }
+    font-size:1rem;
+
+    word-wrap: break-word;
+    width: 80%;
+    max-width: 80%;
+    padding: 1% 48.3%;
 }
 
 @media (min-width: 800px) and (max-width: 1400px) {
@@ -113,15 +118,12 @@ input:hover {
     }
 }
 
-@media (max-width: 800px){
-input:hover {
+    font-size:1rem;
     
-    padding-top: 3%;
-    padding-right: 5%;
-    width: 20px;
-    height: auto;
-    padding-bottom: 40px;
-    opacity: 0.6;
+    word-wrap: break-word;
+    width: 80%;
+    max-width: 80%;
+    padding: 1% 48.3%;
 
     }
 }
