@@ -3,6 +3,8 @@
 A way for me to show off what I'm developing. Will be publicly hosted and continually worked on over time!
 Github Pages will be used for hosting
 
+The website is designed to be attached to my CV, hence the lack of an about me
+
 ## Dependencies
 
 | Name | Function |
