@@ -8,7 +8,7 @@ export interface ProjectedQuali {
 export const ProjectedQuali: ProjectedQuali[] = [
 {
     title: 'FA in Software Development Year 2',
-    org: 'South lanarkshire College',
+    org: 'South Lanarkshire College',
     period: '2026 - 2027',
     details: 'TBC',
     featured: true,
