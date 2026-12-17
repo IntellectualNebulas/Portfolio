@@ -23,15 +23,17 @@ body {
     }
  }
 
-  @media (max-width: 900px) {
+  @media (max-width: 700px) {
 .footertext {
 
-    margin-left: 32%;
+    margin-left: 0%;
 
     }
  }
 
-@media (min-width: 900px) and (max-width: 1400px) {
+
+
+@media (min-width: 700px) and (max-width: 1400px) {
 .footertext {
 
     margin-left: 32%;
@@ -178,32 +180,15 @@ input:hover {
     }
 }
 
- @media (max-width: 800px) {
+ @media (max-width: 700px) {
 .sidebar  {
 
-  height: 100%;
-  width: 25%;
-
-  position: fixed; 
-  z-index: 1; 
-  top: 0; 
-  left: 0;
-
-  background-color: #111;
-  overflow-x: hidden;
-
-  padding-top: 3%;
-  padding-left: 3%;
-  padding-right: 3%;
-
-  line-height: 1.5;
-  border-right:0.6px solid #6B6B6B;
-  font-size: small;
+    display: none;
 
     }
 }
 
-@media (min-width: 800px) and (max-width: 1400px) {
+@media (min-width: 700px) and (max-width: 1400px) {
 .sidebar  {
 
   height: 100%;
@@ -280,10 +265,10 @@ img {
     }
 }
 
-@media (max-width: 900px) { 
+@media (max-width: 700px) { 
 .position {
 
-  margin-left: 30%;
+  margin-left: 10%;
   padding: 3%;
 
     }
@@ -298,7 +283,7 @@ img {
     }
 }
 
-@media (min-width: 900px) and (max-width: 1200px) {
+@media (min-width: 700px) and (max-width: 1200px) {
 .position {
 
   margin-left: 30%;
